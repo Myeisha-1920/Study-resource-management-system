@@ -202,7 +202,17 @@ By combining web-based resource management with AI-based smart assistance, the p
 
 The project demonstrates how web technologies and intelligent features can be combined to address common challenges faced by students in accessing educational resources.
 
-15. Developed By
+15. Project Screenshots
+
+Screenshots of the Study Resource Management System interface:
+
+<img width="1203" height="609" alt="Screenshot 2026-04-04 110727" src="https://github.com/user-attachments/assets/465965f4-7731-4982-b5c3-3ca2b8eef94c" />
+<img width="1749" height="741" alt="Screenshot 2026-04-04 110749" src="https://github.com/user-attachments/assets/f0091f32-c54c-47d9-b5ff-e0e01ab5348e" />
+<img width="1095" height="715" alt="Screenshot 2026-04-04 110806" src="https://github.com/user-attachments/assets/71f32dfd-5f9f-45c7-96e8-0c75ef56e437" />
+<img width="1740" height="724" alt="Screenshot 2026-04-04 110836" src="https://github.com/user-attachments/assets/601d0bda-425f-4524-b783-ba793e531233" />
+<img width="1713" height="658" alt="Screenshot 2026-04-04 110854" src="https://github.com/user-attachments/assets/ddd30d5c-505c-449a-bc24-b9b72cd1e83c" />
+
+16. Developed By
 
 Name: Myeisha
 
